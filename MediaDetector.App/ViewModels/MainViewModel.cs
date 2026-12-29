@@ -14,7 +14,7 @@ namespace MediaDetector.App.ViewModels;
 
 public sealed partial class MainViewModel : ObservableObject
 {
-    private readonly DetectService _detect = new();
+    private readonly DetectService _detect;
 
     [ObservableProperty] private string _url = "";
     [ObservableProperty] private bool _detecting;
@@ -29,6 +29,15 @@ public sealed partial class MainViewModel : ObservableObject
     // the same value to BOTH the single-video and playlist flows. Owning a copy
     // per panel would let the two disagree.
     [ObservableProperty] private bool _cleanNames = App.Settings.CleanNames;
+
+    public MainViewModel() : this(new DetectService())
+    {
+    }
+
+    public MainViewModel(DetectService detect)
+    {
+        _detect = detect;
+    }
 
     public StatusBarViewModel Status { get; } =
         new(new StatusService(_ => DependencyChecker.BuildDefaultAsync()));
@@ -87,8 +96,9 @@ public sealed partial class MainViewModel : ObservableObject
             if (kind.HasPlaylist)
             {
                 var result = await _detect.DetectPlaylistAsync(Url, ct);
-                // Playlist failure is non-fatal -- the single-video flow may still work.
                 if (result.Ok) Playlist = result.Value;
+                // Non-fatal next to a video, but the only outcome of a playlist-only URL.
+                else if (!kind.HasVideo) Error = result.Error;
             }
         }
         finally

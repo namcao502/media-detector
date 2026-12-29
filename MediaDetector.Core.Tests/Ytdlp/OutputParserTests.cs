@@ -89,6 +89,11 @@ public class OutputParserTests
             OutputParser.ParseDestination(@"[Merger] Merging formats into ""C:\out\a.mp4"""));
 
     [Fact]
+    public void ParseDestination_ReadsExtractAudioLine()
+        => Assert.Equal(@"C:\out\a.mp3",
+            OutputParser.ParseDestination(@"[ExtractAudio] Destination: C:\out\a.mp3"));
+
+    [Fact]
     public void ParseThumbnailPath_ReadsWritingThumbnailLine()
         => Assert.Equal(@"C:\out\a.webp",
             OutputParser.ParseThumbnailPath(@"[info] Writing video thumbnail 1 to: C:\out\a.webp"));

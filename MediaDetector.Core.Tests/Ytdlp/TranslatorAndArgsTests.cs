@@ -58,6 +58,18 @@ public class DownloadTranslatorTests
         Assert.Equal(@"C:\out\a.mp4", result.SavedPath);
     }
 
+    // yt-dlp deletes the .m4a after converting, so keeping the download path
+    // would tag a file that no longer exists and lose the cover art.
+    [Fact]
+    public async Task Translate_ExtractAudioDestinationOverridesDownload()
+    {
+        var (_, result) = await Run(0,
+            @"[download] Destination: C:\out\a.m4a",
+            @"[ExtractAudio] Destination: C:\out\a.mp3",
+            @"Deleting original file C:\out\a.m4a (pass -k to keep)");
+        Assert.Equal(@"C:\out\a.mp3", result.SavedPath);
+    }
+
     [Fact]
     public async Task Translate_CollectsErrorTextWithoutPrefix()
     {

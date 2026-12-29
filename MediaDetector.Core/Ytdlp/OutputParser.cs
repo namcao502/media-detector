@@ -90,8 +90,10 @@ public static class OutputParser
         return null;
     }
 
+    // ExtractAudio too: after an mp3 conversion yt-dlp deletes the downloaded file,
+    // so the path to tag is the converted one.
     private static readonly Regex DownloadDest =
-        new(@"\[download\] Destination: (.+)$", RegexOptions.CultureInvariant);
+        new(@"\[(?:download|ExtractAudio)\] Destination: (.+)$", RegexOptions.CultureInvariant);
 
     private static readonly Regex MergerDest =
         new(@"\[Merger\] Merging formats into ""(.+)""$", RegexOptions.CultureInvariant);
