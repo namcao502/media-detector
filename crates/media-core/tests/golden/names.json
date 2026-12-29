@@ -1,0 +1,2236 @@
+[
+  {
+    "input": {
+      "title": "Instant Crush",
+      "track": null,
+      "artist": "Daft Punk",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Instant Crush",
+    "split": {
+      "title": "Instant Crush",
+      "artist": "Daft Punk"
+    },
+    "download_stem": "Instant Crush - Daft Punk",
+    "raw_stem": "Instant Crush",
+    "sanitize_user_stem": "Instant Crush",
+    "output_template": "Instant Crush - Daft Punk.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Instant Crush",
+      "artist": "Daft Punk"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Daft Punk"
+    }
+  },
+  {
+    "input": {
+      "title": "Daft Punk - Instant Crush",
+      "track": null,
+      "artist": null,
+      "uploader": "Daft Punk",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Daft Punk - Instant Crush",
+    "split": {
+      "title": "Instant Crush",
+      "artist": "Daft Punk"
+    },
+    "download_stem": "Instant Crush - Daft Punk",
+    "raw_stem": "Daft Punk - Instant Crush",
+    "sanitize_user_stem": "Daft Punk - Instant Crush",
+    "output_template": "Instant Crush - Daft Punk.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Instant Crush",
+      "artist": "Daft Punk"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Daft Punk"
+    }
+  },
+  {
+    "input": {
+      "title": "Son Tung M-TP - Topic",
+      "track": null,
+      "artist": null,
+      "uploader": "Son Tung M-TP - Topic",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Son Tung M-TP - Topic",
+    "split": {
+      "title": "Topic",
+      "artist": "Son Tung M-TP"
+    },
+    "download_stem": "Topic - Son Tung M-TP",
+    "raw_stem": "Son Tung M-TP - Topic",
+    "sanitize_user_stem": "Son Tung M-TP - Topic",
+    "output_template": "Topic - Son Tung M-TP.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Topic",
+      "artist": "Son Tung M-TP"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Son Tung M-TP"
+    }
+  },
+  {
+    "input": {
+      "title": "PBN 66 | Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Trần Trừng Trị",
+      "cast": "Kiều Linh, Chí Tài"
+    },
+    "clean_title": "PBN 66 | Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài",
+    "split": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "download_stem": "Trần Trừng Trị - Kiều Linh, Chí Tài",
+    "raw_stem": "PBN 66 ｜ Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "sanitize_user_stem": "PBN 66 ｜ Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "output_template": "Trần Trừng Trị - Kiều Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Kiều Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Con Sáo Sang Sông",
+      "cast": "Hoài Linh, Chí Tài"
+    },
+    "clean_title": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "split": {
+      "title": "Con Sáo Sang Sông",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "download_stem": "Con Sáo Sang Sông - Hoài Linh, Chí Tài",
+    "raw_stem": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "sanitize_user_stem": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "output_template": "Con Sáo Sang Sông - Hoài Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Con Sáo Sang Sông",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Chuyện Ba Người",
+      "cast": "Hoài Linh, Long Đẹp Trai, Tú Tri"
+    },
+    "clean_title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri",
+    "split": {
+      "title": "Chuyện Ba Người",
+      "artist": "Hoài Linh, Long Đẹp Trai, Tú Tri"
+    },
+    "download_stem": "Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri",
+    "raw_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri",
+    "sanitize_user_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri",
+    "output_template": "Chuyện Ba Người - Hoài Linh, Long Đẹp Trai, Tú Tri.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Chuyện Ba Người",
+      "artist": "Hoài Linh, Long Đẹp Trai, Tú Tri"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Long Đẹp Trai, Tú Tri"
+    }
+  },
+  {
+    "input": {
+      "title": "Hai Phong, Ha Noi - Trip",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hai Phong, Ha Noi - Trip",
+    "split": {
+      "title": "Hai Phong, Ha Noi - Trip",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hai Phong, Ha Noi - Trip - Unknown",
+    "raw_stem": "Hai Phong, Ha Noi - Trip",
+    "sanitize_user_stem": "Hai Phong, Ha Noi - Trip",
+    "output_template": "Hai Phong, Ha Noi - Trip - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hai Phong, Ha Noi - Trip",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Chí Tài, Thúy Nga - Áo Em | Thúy Nga | Paris By Night",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Áo Em",
+      "cast": "Chí Tài, Thúy Nga"
+    },
+    "clean_title": "Hài Chí Tài, Thúy Nga - Áo Em | Thúy Nga | Paris By Night",
+    "split": {
+      "title": "Áo Em",
+      "artist": "Chí Tài, Thúy Nga"
+    },
+    "download_stem": "Áo Em - Chí Tài, Thúy Nga",
+    "raw_stem": "Hài Chí Tài, Thúy Nga - Áo Em ｜ Thúy Nga ｜ Paris By Night",
+    "sanitize_user_stem": "Hài Chí Tài, Thúy Nga - Áo Em ｜ Thúy Nga ｜ Paris By Night",
+    "output_template": "Áo Em - Chí Tài, Thúy Nga.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Áo Em",
+      "artist": "Chí Tài, Thúy Nga"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Chí Tài, Thúy Nga"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch \"Tệ Hơn Vợ Thằng Đậu\" | Phi Nhung, Bảo Chung | Về Quê Em 1",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Tệ Hơn Vợ Thằng Đậu",
+      "cast": "Phi Nhung, Bảo Chung"
+    },
+    "clean_title": "Hài Kịch \"Tệ Hơn Vợ Thằng Đậu\" | Phi Nhung, Bảo Chung | Về Quê Em 1",
+    "split": {
+      "title": "Tệ Hơn Vợ Thằng Đậu",
+      "artist": "Phi Nhung, Bảo Chung"
+    },
+    "download_stem": "Tệ Hơn Vợ Thằng Đậu - Phi Nhung, Bảo Chung",
+    "raw_stem": "Hài Kịch ＂Tệ Hơn Vợ Thằng Đậu＂ ｜ Phi Nhung, Bảo Chung ｜ Về Quê Em 1",
+    "sanitize_user_stem": "Hài Kịch ＂Tệ Hơn Vợ Thằng Đậu＂ ｜ Phi Nhung, Bảo Chung ｜ Về Quê Em 1",
+    "output_template": "Tệ Hơn Vợ Thằng Đậu - Phi Nhung, Bảo Chung.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Tệ Hơn Vợ Thằng Đậu",
+      "artist": "Phi Nhung, Bảo Chung"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Phi Nhung, Bảo Chung"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Mới || Cổ Tích Một Tình Yêu || Hoài Linh, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Hài Kịch Mới || Cổ Tích Một Tình Yêu",
+      "cast": "Hoài Linh, Chí Tài"
+    },
+    "clean_title": "Hài Kịch Mới || Cổ Tích Một Tình Yêu || Hoài Linh, Chí Tài",
+    "split": {
+      "title": "Hài Kịch Mới || Cổ Tích Một Tình Yêu",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "download_stem": "Hài Kịch Mới ｜｜ Cổ Tích Một Tình Yêu - Hoài Linh, Chí Tài",
+    "raw_stem": "Hài Kịch Mới ｜｜ Cổ Tích Một Tình Yêu ｜｜ Hoài Linh, Chí Tài",
+    "sanitize_user_stem": "Hài Kịch Mới ｜｜ Cổ Tích Một Tình Yêu ｜｜ Hoài Linh, Chí Tài",
+    "output_template": "Hài Kịch Mới ｜｜ Cổ Tích Một Tình Yêu - Hoài Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hài Kịch Mới || Cổ Tích Một Tình Yêu",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "split": {
+      "title": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "artist": "Unknown"
+    },
+    "download_stem": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long - Unknown",
+    "raw_stem": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "sanitize_user_stem": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "output_template": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+    "split": {
+      "title": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+      "artist": "Unknown"
+    },
+    "download_stem": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Unknown",
+    "raw_stem": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+    "sanitize_user_stem": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+    "output_template": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Chí Tài Xem Đi Xem lại 10000 Lần Không Chán",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hot",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hot",
+    "split": {
+      "title": "Hot",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hot - Unknown",
+    "raw_stem": "Hot",
+    "sanitize_user_stem": "Hot",
+    "output_template": "Hot - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hot",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+    "split": {
+      "title": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+      "artist": "Unknown"
+    },
+    "download_stem": "Kiều Linh, Trang Thanh Lan, Chí Tài - Unknown",
+    "raw_stem": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+    "sanitize_user_stem": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+    "output_template": "Kiều Linh, Trang Thanh Lan, Chí Tài - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Kiều Linh, Trang Thanh Lan, Chí Tài",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hồng Đào & Quang Minh",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hồng Đào & Quang Minh",
+    "split": {
+      "title": "Hồng Đào & Quang Minh",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hồng Đào & Quang Minh - Unknown",
+    "raw_stem": "Hồng Đào & Quang Minh",
+    "sanitize_user_stem": "Hồng Đào & Quang Minh",
+    "output_template": "Hồng Đào & Quang Minh - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hồng Đào & Quang Minh",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+    "split": {
+      "title": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời - Unknown",
+    "raw_stem": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+    "sanitize_user_stem": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+    "output_template": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hài Hoài Linh, Chí Tài Xem Đi Xem lại 10000 Lần Không Chán - Hài Kịch Không Xem Tiếc Cả Đời",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "split": {
+      "title": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "artist": "Unknown"
+    },
+    "download_stem": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long - Unknown",
+    "raw_stem": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "sanitize_user_stem": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+    "output_template": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "HÀI TẾT MỚI NHẤT -BÍ MẬT CỦA MẸ - Vở hài kịch lấy nhiều nước mắt khán giả của Xuân Bắc, Tự Long",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Daft Punk",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Daft Punk",
+    "split": {
+      "title": "Daft Punk",
+      "artist": "Unknown"
+    },
+    "download_stem": "Daft Punk - Unknown",
+    "raw_stem": "Daft Punk",
+    "sanitize_user_stem": "Daft Punk",
+    "output_template": "Daft Punk - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Daft Punk",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Blade Runner 2049",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Blade Runner 2049",
+    "split": {
+      "title": "Blade Runner 2049",
+      "artist": "Unknown"
+    },
+    "download_stem": "Blade Runner 2049 - Unknown",
+    "raw_stem": "Blade Runner 2049",
+    "sanitize_user_stem": "Blade Runner 2049",
+    "output_template": "Blade Runner 2049 - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Blade Runner 2049",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song 1080p 60fps 4K",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Unknown",
+    "raw_stem": "Song 1080p 60fps 4K",
+    "sanitize_user_stem": "Song 1080p 60fps 4K",
+    "output_template": "Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song (Official Music Video)",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Unknown",
+    "raw_stem": "Song (Official Music Video)",
+    "sanitize_user_stem": "Song (Official Music Video)",
+    "output_template": "Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a/b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a/b",
+    "split": {
+      "title": "a/b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a⧸b - Unknown",
+    "raw_stem": "a⧸b",
+    "sanitize_user_stem": "a⧸b",
+    "output_template": "a⧸b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a/b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a\\b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a\\b",
+    "split": {
+      "title": "a\\b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a⧹b - Unknown",
+    "raw_stem": "a⧹b",
+    "sanitize_user_stem": "a⧹b",
+    "output_template": "a⧹b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a\\b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a:b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a:b",
+    "split": {
+      "title": "a:b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a：b - Unknown",
+    "raw_stem": "a：b",
+    "sanitize_user_stem": "a：b",
+    "output_template": "a：b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a:b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a?b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a?b",
+    "split": {
+      "title": "a?b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a？b - Unknown",
+    "raw_stem": "a？b",
+    "sanitize_user_stem": "a？b",
+    "output_template": "a？b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a?b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a|b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a|b",
+    "split": {
+      "title": "a|b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a｜b - Unknown",
+    "raw_stem": "a｜b",
+    "sanitize_user_stem": "a｜b",
+    "output_template": "a｜b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a|b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a\"b<c>d*e",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a\"b<c>d*e",
+    "split": {
+      "title": "a\"b<c>d*e",
+      "artist": "Unknown"
+    },
+    "download_stem": "a＂b＜c＞d＊e - Unknown",
+    "raw_stem": "a＂b＜c＞d＊e",
+    "sanitize_user_stem": "a＂b＜c＞d＊e",
+    "output_template": "a＂b＜c＞d＊e - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a\"b<c>d*e",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a\u0085b",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a\u0085b",
+    "split": {
+      "title": "a\u0085b",
+      "artist": "Unknown"
+    },
+    "download_stem": "a\u0085b - Unknown",
+    "raw_stem": "a\u0085b",
+    "sanitize_user_stem": "a\u0085b",
+    "output_template": "a\u0085b - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a\u0085b",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "a\u0001b\u007Fc\u0080d\u009F",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "a\u0001b\u007Fc\u0080d\u009F",
+    "split": {
+      "title": "a\u0001b\u007Fc\u0080d\u009F",
+      "artist": "Unknown"
+    },
+    "download_stem": "abc\u0080d\u009F - Unknown",
+    "raw_stem": "abc\u0080d\u009F",
+    "sanitize_user_stem": "abc\u0080d\u009F",
+    "output_template": "abc\u0080d\u009F - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "a\u0001b\u007Fc\u0080d\u009F",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "../../etc/passwd",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "../../etc/passwd",
+    "split": {
+      "title": "../../etc/passwd",
+      "artist": "Unknown"
+    },
+    "download_stem": "..⧸..⧸etc⧸passwd - Unknown",
+    "raw_stem": "..⧸..⧸etc⧸passwd",
+    "sanitize_user_stem": "..⧸..⧸etc⧸passwd",
+    "output_template": "..⧸..⧸etc⧸passwd - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "../../etc/passwd",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "..\\..\\Windows\\System32",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "..\\..\\Windows\\System32",
+    "split": {
+      "title": "..\\..\\Windows\\System32",
+      "artist": "Unknown"
+    },
+    "download_stem": "..⧹..⧹Windows⧹System32 - Unknown",
+    "raw_stem": "..⧹..⧹Windows⧹System32",
+    "sanitize_user_stem": "..⧹..⧹Windows⧹System32",
+    "output_template": "..⧹..⧹Windows⧹System32 - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "..\\..\\Windows\\System32",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "",
+    "split": {
+      "title": "",
+      "artist": "Unknown"
+    },
+    "download_stem": "- Unknown",
+    "raw_stem": "Untitled",
+    "sanitize_user_stem": null,
+    "output_template": "- Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "   ",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "",
+    "split": {
+      "title": "",
+      "artist": "Unknown"
+    },
+    "download_stem": "- Unknown",
+    "raw_stem": "Untitled",
+    "sanitize_user_stem": null,
+    "output_template": "- Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": ".",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": ".",
+    "split": {
+      "title": ".",
+      "artist": "Unknown"
+    },
+    "download_stem": ". - Unknown",
+    "raw_stem": ".",
+    "sanitize_user_stem": null,
+    "output_template": ". - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": ".",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "..",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "..",
+    "split": {
+      "title": "..",
+      "artist": "Unknown"
+    },
+    "download_stem": ".. - Unknown",
+    "raw_stem": "..",
+    "sanitize_user_stem": null,
+    "output_template": ".. - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "..",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": ".....",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": ".....",
+    "split": {
+      "title": ".....",
+      "artist": "Unknown"
+    },
+    "download_stem": "..... - Unknown",
+    "raw_stem": ".....",
+    "sanitize_user_stem": null,
+    "output_template": "..... - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": ".....",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "100% Song",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "100% Song",
+    "split": {
+      "title": "100% Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "100% Song - Unknown",
+    "raw_stem": "100% Song",
+    "sanitize_user_stem": "100% Song",
+    "output_template": "100%% Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "100% Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "C:\\out\\100% Song",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "C:\\out\\100% Song",
+    "split": {
+      "title": "C:\\out\\100% Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "C：⧹out⧹100% Song - Unknown",
+    "raw_stem": "C：⧹out⧹100% Song",
+    "sanitize_user_stem": "C：⧹out⧹100% Song",
+    "output_template": "C：⧹out⧹100%% Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "C:\\out\\100% Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song",
+      "track": null,
+      "artist": "",
+      "uploader": "Some Channel",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Some Channel"
+    },
+    "download_stem": "Song - Some Channel",
+    "raw_stem": "Song",
+    "sanitize_user_stem": "Song",
+    "output_template": "Song - Some Channel.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Some Channel"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Some Channel"
+    }
+  },
+  {
+    "input": {
+      "title": "Real Title",
+      "track": "",
+      "artist": "A",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Real Title",
+    "split": {
+      "title": "Real Title",
+      "artist": "A"
+    },
+    "download_stem": "Real Title - A",
+    "raw_stem": "Real Title",
+    "sanitize_user_stem": "Real Title",
+    "output_template": "Real Title - A.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Real Title",
+      "artist": "A"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "A"
+    }
+  },
+  {
+    "input": {
+      "title": "T",
+      "track": null,
+      "artist": "",
+      "uploader": "",
+      "channel": ""
+    },
+    "show": null,
+    "clean_title": "T",
+    "split": {
+      "title": "T",
+      "artist": "Unknown"
+    },
+    "download_stem": "T - Unknown",
+    "raw_stem": "T",
+    "sanitize_user_stem": "T",
+    "output_template": "T - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "T",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+    "split": {
+      "title": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+      "artist": "Unknown"
+    },
+    "download_stem": "A\u00A0B\u00A0C\u00A0D\u00A0E - Unknown",
+    "raw_stem": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+    "sanitize_user_stem": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+    "output_template": "A\u00A0B\u00A0C\u00A0D\u00A0E - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "A\u00A0B\u00A0C\u00A0D\u00A0E",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài\u00A0Hoài\u00A0Linh,\u00A0Chí\u00A0Tài\u00A0-\u00A0Áo\u00A0Em",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Áo\u00A0Em",
+      "cast": "Hoài\u00A0Linh,\u00A0Chí\u00A0Tài"
+    },
+    "clean_title": "Hài\u00A0Hoài\u00A0Linh,\u00A0Chí\u00A0Tài\u00A0-\u00A0Áo\u00A0Em",
+    "split": {
+      "title": "Áo\u00A0Em",
+      "artist": "Hoài\u00A0Linh,\u00A0Chí\u00A0Tài"
+    },
+    "download_stem": "Áo\u00A0Em - Hoài\u00A0Linh,\u00A0Chí\u00A0Tài",
+    "raw_stem": "Hài\u00A0Hoài\u00A0Linh,\u00A0Chí\u00A0Tài\u00A0-\u00A0Áo\u00A0Em",
+    "sanitize_user_stem": "Hài\u00A0Hoài\u00A0Linh,\u00A0Chí\u00A0Tài\u00A0-\u00A0Áo\u00A0Em",
+    "output_template": "Áo\u00A0Em - Hoài\u00A0Linh,\u00A0Chí\u00A0Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Áo\u00A0Em",
+      "artist": "Hoài\u00A0Linh,\u00A0Chí\u00A0Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài\u00A0Linh,\u00A0Chí\u00A0Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Song",
+      "track": null,
+      "artist": "Daft Punk",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Daft Punk"
+    },
+    "download_stem": "Song - Daft Punk",
+    "raw_stem": "Song",
+    "sanitize_user_stem": "Song",
+    "output_template": "Song - Daft Punk.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Daft Punk"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Daft Punk"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch \"Bài Học Nhớ Đời\" | PBN 123 | Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+      "track": null,
+      "artist": null,
+      "uploader": "Thuy Nga",
+      "channel": null
+    },
+    "show": {
+      "track": "Bài Học Nhớ Đời",
+      "cast": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    },
+    "clean_title": "Hài Kịch \"Bài Học Nhớ Đời\" | PBN 123 | Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+    "split": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    },
+    "download_stem": "Bài Học Nhớ Đời - Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+    "raw_stem": "Hài Kịch ＂Bài Học Nhớ Đời＂ ｜ PBN 123 ｜ Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+    "sanitize_user_stem": "Hài Kịch ＂Bài Học Nhớ Đời＂ ｜ PBN 123 ｜ Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+    "output_template": "Bài Học Nhớ Đời - Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch \"Cha Già Dấu Yêu\" | PBN 106 | Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga",
+      "track": null,
+      "artist": null,
+      "uploader": "Thuy Nga",
+      "channel": null
+    },
+    "show": {
+      "track": "Cha Già Dấu Yêu",
+      "cast": "Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga"
+    },
+    "clean_title": "Hài Kịch \"Cha Già Dấu Yêu\" | PBN 106 | Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga",
+    "split": {
+      "title": "Cha Già Dấu Yêu",
+      "artist": "Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga"
+    },
+    "download_stem": "Cha Già Dấu Yêu - Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga",
+    "raw_stem": "Hài Kịch ＂Cha Già Dấu Yêu＂ ｜ PBN 106 ｜ Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga",
+    "sanitize_user_stem": "Hài Kịch ＂Cha Già Dấu Yêu＂ ｜ PBN 106 ｜ Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga",
+    "output_template": "Cha Già Dấu Yêu - Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Cha Già Dấu Yêu",
+      "artist": "Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Chí Tài, Việt Hương, Hoài Tâm, Thúy Nga"
+    }
+  },
+  {
+    "input": {
+      "title": "Bài Học Nhớ Đời",
+      "track": null,
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Bài Học Nhớ Đời",
+    "split": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    },
+    "download_stem": "Bài Học Nhớ Đời - Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm",
+    "raw_stem": "Bài Học Nhớ Đời",
+    "sanitize_user_stem": "Bài Học Nhớ Đời",
+    "output_template": "Bài Học Nhớ Đời - Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Việt Hương, Chí Tài, Thúy Nga, Hoài Tâm"
+    }
+  },
+  {
+    "input": {
+      "title": "[Gala cười] Kẻ trộm đêm 30",
+      "track": null,
+      "artist": null,
+      "uploader": "VTV Go",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "[Gala cười] Kẻ trộm đêm 30",
+    "split": {
+      "title": "[Gala cười] Kẻ trộm đêm 30",
+      "artist": "VTV Go"
+    },
+    "download_stem": "[Gala cười] Kẻ trộm đêm 30 - VTV Go",
+    "raw_stem": "[Gala cười] Kẻ trộm đêm 30",
+    "sanitize_user_stem": "[Gala cười] Kẻ trộm đêm 30",
+    "output_template": "[Gala cười] Kẻ trộm đêm 30 - VTV Go.%(ext)s",
+    "metadata_clean_on": {
+      "title": "[Gala cười] Kẻ trộm đêm 30",
+      "artist": "VTV Go"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "VTV Go"
+    }
+  },
+  {
+    "input": {
+      "title": "",
+      "track": null,
+      "artist": null,
+      "uploader": "VTV Go",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "",
+    "split": {
+      "title": "",
+      "artist": "VTV Go"
+    },
+    "download_stem": "- VTV Go",
+    "raw_stem": "Untitled",
+    "sanitize_user_stem": null,
+    "output_template": "- VTV Go.%(ext)s",
+    "metadata_clean_on": {
+      "title": "",
+      "artist": "VTV Go"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "VTV Go"
+    }
+  },
+  {
+    "input": {
+      "title": "   ",
+      "track": null,
+      "artist": null,
+      "uploader": "VTV Go",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "",
+    "split": {
+      "title": "",
+      "artist": "VTV Go"
+    },
+    "download_stem": "- VTV Go",
+    "raw_stem": "Untitled",
+    "sanitize_user_stem": null,
+    "output_template": "- VTV Go.%(ext)s",
+    "metadata_clean_on": {
+      "title": "",
+      "artist": "VTV Go"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "VTV Go"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch \"Bài Học Nhớ Đời\" | PBN 123 | Việt Hương, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": "Thuy Nga",
+      "channel": null
+    },
+    "show": {
+      "track": "Bài Học Nhớ Đời",
+      "cast": "Việt Hương, Chí Tài"
+    },
+    "clean_title": "Hài Kịch \"Bài Học Nhớ Đời\" | PBN 123 | Việt Hương, Chí Tài",
+    "split": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài"
+    },
+    "download_stem": "Bài Học Nhớ Đời - Việt Hương, Chí Tài",
+    "raw_stem": "Hài Kịch ＂Bài Học Nhớ Đời＂ ｜ PBN 123 ｜ Việt Hương, Chí Tài",
+    "sanitize_user_stem": "Hài Kịch ＂Bài Học Nhớ Đời＂ ｜ PBN 123 ｜ Việt Hương, Chí Tài",
+    "output_template": "Bài Học Nhớ Đời - Việt Hương, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Bài Học Nhớ Đời",
+      "artist": "Việt Hương, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Việt Hương, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch \"Cha Già Dấu Yêu\" | PBN 106 | Chí Tài, Việt Hương",
+      "track": null,
+      "artist": null,
+      "uploader": "Thuy Nga",
+      "channel": null
+    },
+    "show": {
+      "track": "Cha Già Dấu Yêu",
+      "cast": "Chí Tài, Việt Hương"
+    },
+    "clean_title": "Hài Kịch \"Cha Già Dấu Yêu\" | PBN 106 | Chí Tài, Việt Hương",
+    "split": {
+      "title": "Cha Già Dấu Yêu",
+      "artist": "Chí Tài, Việt Hương"
+    },
+    "download_stem": "Cha Già Dấu Yêu - Chí Tài, Việt Hương",
+    "raw_stem": "Hài Kịch ＂Cha Già Dấu Yêu＂ ｜ PBN 106 ｜ Chí Tài, Việt Hương",
+    "sanitize_user_stem": "Hài Kịch ＂Cha Già Dấu Yêu＂ ｜ PBN 106 ｜ Chí Tài, Việt Hương",
+    "output_template": "Cha Già Dấu Yêu - Chí Tài, Việt Hương.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Cha Già Dấu Yêu",
+      "artist": "Chí Tài, Việt Hương"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Chí Tài, Việt Hương"
+    }
+  },
+  {
+    "input": {
+      "title": "Party \uD83C\uDF89 Song \uD83C\uDFB6 (Official Video)",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": "DJ \uD83C\uDFA7 - Topic"
+    },
+    "show": null,
+    "clean_title": "Party \uD83C\uDF89 Song \uD83C\uDFB6",
+    "split": {
+      "title": "Party \uD83C\uDF89 Song \uD83C\uDFB6",
+      "artist": "DJ \uD83C\uDFA7"
+    },
+    "download_stem": "Party \uD83C\uDF89 Song \uD83C\uDFB6 - DJ \uD83C\uDFA7",
+    "raw_stem": "Party \uD83C\uDF89 Song \uD83C\uDFB6 (Official Video)",
+    "sanitize_user_stem": "Party \uD83C\uDF89 Song \uD83C\uDFB6 (Official Video)",
+    "output_template": "Party \uD83C\uDF89 Song \uD83C\uDFB6 - DJ \uD83C\uDFA7.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Party \uD83C\uDF89 Song \uD83C\uDFB6",
+      "artist": "DJ \uD83C\uDFA7"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "DJ \uD83C\uDFA7"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Long Cast\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Long Cast",
+      "cast": null
+    },
+    "clean_title": "\"Long Cast\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaa",
+    "split": {
+      "title": "Long Cast",
+      "artist": "Unknown"
+    },
+    "download_stem": "Long Cast - Unknown",
+    "raw_stem": "＂Long Cast＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaa",
+    "sanitize_user_stem": "＂Long Cast＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaa",
+    "output_template": "Long Cast - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Long Cast",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Cast 119\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Cast 119",
+      "cast": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa"
+    },
+    "clean_title": "\"Cast 119\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa",
+    "split": {
+      "title": "Cast 119",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa"
+    },
+    "download_stem": "Cast 119 - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa",
+    "raw_stem": "＂Cast 119＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa",
+    "sanitize_user_stem": "＂Cast 119＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa",
+    "output_template": "Cast 119 - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Cast 119",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaa"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Cast 120\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Cast 120",
+      "cast": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "clean_title": "\"Cast 120\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "split": {
+      "title": "Cast 120",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "download_stem": "Cast 120 - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "raw_stem": "＂Cast 120＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "sanitize_user_stem": "＂Cast 120＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "output_template": "Cast 120 - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Cast 120",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Cast 121\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Cast 121",
+      "cast": null
+    },
+    "clean_title": "\"Cast 121\" | Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "split": {
+      "title": "Cast 121",
+      "artist": "Unknown"
+    },
+    "download_stem": "Cast 121 - Unknown",
+    "raw_stem": "＂Cast 121＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "sanitize_user_stem": "＂Cast 121＂ ｜ Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "output_template": "Cast 121 - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Cast 121",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Emoji 120\" | Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Emoji 120",
+      "cast": "Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa"
+    },
+    "clean_title": "\"Emoji 120\" | Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa",
+    "split": {
+      "title": "Emoji 120",
+      "artist": "Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa"
+    },
+    "download_stem": "Emoji 120 - Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa",
+    "raw_stem": "＂Emoji 120＂ ｜ Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa",
+    "sanitize_user_stem": "＂Emoji 120＂ ｜ Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa",
+    "output_template": "Emoji 120 - Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Emoji 120",
+      "artist": "Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaa"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Emoji 121\" | Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Emoji 121",
+      "cast": null
+    },
+    "clean_title": "\"Emoji 121\" | Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaaa",
+    "split": {
+      "title": "Emoji 121",
+      "artist": "Unknown"
+    },
+    "download_stem": "Emoji 121 - Unknown",
+    "raw_stem": "＂Emoji 121＂ ｜ Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaaa",
+    "sanitize_user_stem": "＂Emoji 121＂ ｜ Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Lê \uD83C\uDF89, Võ aaaaaaaaaaaaa",
+    "output_template": "Emoji 121 - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Emoji 121",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Tên Vở",
+      "cast": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "clean_title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "split": {
+      "title": "Tên Vở",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "download_stem": "Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "raw_stem": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "sanitize_user_stem": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa",
+    "output_template": "Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Tên Vở",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaa"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "split": {
+      "title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa - Unknown",
+    "raw_stem": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "sanitize_user_stem": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+    "output_template": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hài Kịch Tên Vở - Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Lê Hà, Võ aaaaaaaaaaaaa",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Tie\" | Anh Ba, Anh Tu | Chi Na, Chi Mo",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Tie",
+      "cast": "Anh Ba, Anh Tu"
+    },
+    "clean_title": "\"Tie\" | Anh Ba, Anh Tu | Chi Na, Chi Mo",
+    "split": {
+      "title": "Tie",
+      "artist": "Anh Ba, Anh Tu"
+    },
+    "download_stem": "Tie - Anh Ba, Anh Tu",
+    "raw_stem": "＂Tie＂ ｜ Anh Ba, Anh Tu ｜ Chi Na, Chi Mo",
+    "sanitize_user_stem": "＂Tie＂ ｜ Anh Ba, Anh Tu ｜ Chi Na, Chi Mo",
+    "output_template": "Tie - Anh Ba, Anh Tu.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Tie",
+      "artist": "Anh Ba, Anh Tu"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Anh Ba, Anh Tu"
+    }
+  },
+  {
+    "input": {
+      "title": "\"Units\" | Abcde Fg, Hijk Lm | Lê Hà, Võ Tú Đỗ",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Units",
+      "cast": "Abcde Fg, Hijk Lm"
+    },
+    "clean_title": "\"Units\" | Abcde Fg, Hijk Lm | Lê Hà, Võ Tú Đỗ",
+    "split": {
+      "title": "Units",
+      "artist": "Abcde Fg, Hijk Lm"
+    },
+    "download_stem": "Units - Abcde Fg, Hijk Lm",
+    "raw_stem": "＂Units＂ ｜ Abcde Fg, Hijk Lm ｜ Lê Hà, Võ Tú Đỗ",
+    "sanitize_user_stem": "＂Units＂ ｜ Abcde Fg, Hijk Lm ｜ Lê Hà, Võ Tú Đỗ",
+    "output_template": "Units - Abcde Fg, Hijk Lm.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Units",
+      "artist": "Abcde Fg, Hijk Lm"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Abcde Fg, Hijk Lm"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm - Vở Mới",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Vở Mới",
+      "cast": "Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm"
+    },
+    "clean_title": "Hài Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm - Vở Mới",
+    "split": {
+      "title": "Vở Mới",
+      "artist": "Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm"
+    },
+    "download_stem": "Vở Mới - Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm",
+    "raw_stem": "Hài Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm - Vở Mới",
+    "sanitize_user_stem": "Hài Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm - Vở Mới",
+    "output_template": "Vở Mới - Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Vở Mới",
+      "artist": "Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Chí Tài, Thu Hà Lê, Chí Tâm"
+    }
+  },
+  {
+    "input": {
+      "title": "PBN 66 | Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Trần Trừng Trị",
+      "cast": "Kiều Linh, Chí Tài"
+    },
+    "clean_title": "PBN 66 | Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài",
+    "split": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "download_stem": "Trần Trừng Trị - Kiều Linh, Chí Tài",
+    "raw_stem": "PBN 66 ｜ Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "sanitize_user_stem": "PBN 66 ｜ Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "output_template": "Trần Trừng Trị - Kiều Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Kiều Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Con Sáo Sang Sông",
+      "cast": "Hoài Linh, Chí Tài"
+    },
+    "clean_title": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "split": {
+      "title": "Con Sáo Sang Sông",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "download_stem": "Con Sáo Sang Sông - Hoài Linh, Chí Tài",
+    "raw_stem": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "sanitize_user_stem": "Hài Hoài Linh, Chí Tài - Con Sáo Sang Sông",
+    "output_template": "Con Sáo Sang Sông - Hoài Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Con Sáo Sang Sông",
+      "artist": "Hoài Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Tú Tri\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Chuyện Ba Người",
+      "cast": "Hoài Linh, Tú Tri"
+    },
+    "clean_title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Tú Tri",
+    "split": {
+      "title": "Chuyện Ba Người",
+      "artist": "Hoài Linh, Tú Tri"
+    },
+    "download_stem": "Chuyện Ba Người - Hoài Linh, Tú Tri",
+    "raw_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Tú Tri",
+    "sanitize_user_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Tú Tri",
+    "output_template": "Chuyện Ba Người - Hoài Linh, Tú Tri.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Chuyện Ba Người",
+      "artist": "Hoài Linh, Tú Tri"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Hoài Linh, Tú Tri"
+    }
+  },
+  {
+    "input": {
+      "title": "Song - Official trailer\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Unknown",
+    "raw_stem": "Song - Official trailer",
+    "sanitize_user_stem": "Song - Official trailer",
+    "output_template": "Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song | lyrics ft. Someone\n",
+      "track": null,
+      "artist": "X - topic\n",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "X"
+    },
+    "download_stem": "Song - X",
+    "raw_stem": "Song ｜ lyrics ft. Someone",
+    "sanitize_user_stem": "Song ｜ lyrics ft. Someone",
+    "output_template": "Song - X.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "X"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "X"
+    }
+  },
+  {
+    "input": {
+      "title": "Song feat. Other Person\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Unknown",
+    "raw_stem": "Song feat. Other Person",
+    "sanitize_user_stem": "Song feat. Other Person",
+    "output_template": "Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song (Official Video) MV\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song",
+    "split": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Unknown",
+    "raw_stem": "Song (Official Video) MV",
+    "sanitize_user_stem": "Song (Official Video) MV",
+    "output_template": "Song - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Song - Official\n\n",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Song - Official",
+    "split": {
+      "title": "Song - Official",
+      "artist": "Unknown"
+    },
+    "download_stem": "Song - Official - Unknown",
+    "raw_stem": "Song - Official",
+    "sanitize_user_stem": "Song - Official",
+    "output_template": "Song - Official - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Song - Official",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+    "split": {
+      "title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+      "artist": "Unknown"
+    },
+    "download_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài - Unknown",
+    "raw_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+    "sanitize_user_stem": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+    "output_template": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài - Unknown.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Hài Kịch Chuyện Ba Người - Hoài Linh, Chí Tài",
+      "artist": "Unknown"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Unknown"
+    }
+  },
+  {
+    "input": {
+      "title": "Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "Trần Trừng Trị",
+      "cast": "Kiều Linh, Chí Tài"
+    },
+    "clean_title": "Hài kịch \"Trần Trừng Trị\" - Kiều Linh, Chí Tài",
+    "split": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "download_stem": "Trần Trừng Trị - Kiều Linh, Chí Tài",
+    "raw_stem": "Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "sanitize_user_stem": "Hài kịch ＂Trần Trừng Trị＂ - Kiều Linh, Chí Tài",
+    "output_template": "Trần Trừng Trị - Kiều Linh, Chí Tài.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Trần Trừng Trị",
+      "artist": "Kiều Linh, Chí Tài"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "Kiều Linh, Chí Tài"
+    }
+  },
+  {
+    "input": {
+      "title": "DAFT PUNK - Get Lucky ft. Pharrell Williams [HD]",
+      "track": null,
+      "artist": "daft punk",
+      "uploader": null,
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "DAFT PUNK - Get Lucky",
+    "split": {
+      "title": "Get Lucky",
+      "artist": "daft punk"
+    },
+    "download_stem": "Get Lucky - daft punk",
+    "raw_stem": "DAFT PUNK - Get Lucky ft. Pharrell Williams [HD]",
+    "sanitize_user_stem": "DAFT PUNK - Get Lucky ft. Pharrell Williams [HD]",
+    "output_template": "Get Lucky - daft punk.%(ext)s",
+    "metadata_clean_on": {
+      "title": "Get Lucky",
+      "artist": "daft punk"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "daft punk"
+    }
+  },
+  {
+    "input": {
+      "title": "A.B (C) - Tune",
+      "track": null,
+      "artist": null,
+      "uploader": "A.B (C)",
+      "channel": null
+    },
+    "show": null,
+    "clean_title": "A.B (C) - Tune",
+    "split": {
+      "title": "Tune",
+      "artist": "A.B (C)"
+    },
+    "download_stem": "Tune - A.B (C)",
+    "raw_stem": "A.B (C) - Tune",
+    "sanitize_user_stem": "A.B (C) - Tune",
+    "output_template": "Tune - A.B (C).%(ext)s",
+    "metadata_clean_on": {
+      "title": "Tune",
+      "artist": "A.B (C)"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "A.B (C)"
+    }
+  },
+  {
+    "input": {
+      "title": "HÀI KỊCH CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI",
+      "track": null,
+      "artist": null,
+      "uploader": null,
+      "channel": null
+    },
+    "show": {
+      "track": "CHUYỆN BA NGƯỜI",
+      "cast": "HOÀI LINH, CHÍ TÀI"
+    },
+    "clean_title": "HÀI KỊCH CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI",
+    "split": {
+      "title": "CHUYỆN BA NGƯỜI",
+      "artist": "HOÀI LINH, CHÍ TÀI"
+    },
+    "download_stem": "CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI",
+    "raw_stem": "HÀI KỊCH CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI",
+    "sanitize_user_stem": "HÀI KỊCH CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI",
+    "output_template": "CHUYỆN BA NGƯỜI - HOÀI LINH, CHÍ TÀI.%(ext)s",
+    "metadata_clean_on": {
+      "title": "CHUYỆN BA NGƯỜI",
+      "artist": "HOÀI LINH, CHÍ TÀI"
+    },
+    "metadata_clean_off": null,
+    "metadata_clean_off_custom": {
+      "title": "Typed: name",
+      "artist": "HOÀI LINH, CHÍ TÀI"
+    }
+  }
+]

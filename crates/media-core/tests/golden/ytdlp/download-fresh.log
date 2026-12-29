@@ -1,0 +1,53 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=jNQXAC9IVRw
+[youtube] jNQXAC9IVRw: Downloading webpage
+[youtube] jNQXAC9IVRw: Downloading web embedded client config
+[youtube] jNQXAC9IVRw: Downloading player e03ac44d-tcl
+[youtube] jNQXAC9IVRw: Downloading web embedded player API JSON
+[youtube] jNQXAC9IVRw: Downloading visionos player API JSON
+WARNING: [youtube] jNQXAC9IVRw: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] jNQXAC9IVRw: Some web_embedded client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+[youtube] jNQXAC9IVRw: Downloading m3u8 information
+[info] jNQXAC9IVRw: Downloading 2 format(s): 133, 140
+[info] Downloading video thumbnail 48 ...
+[info] Video Thumbnail 48 does not exist
+[info] Downloading video thumbnail 47 ...
+[info] Video Thumbnail 47 does not exist
+[info] Downloading video thumbnail 46 ...
+[info] Video Thumbnail 46 does not exist
+[info] Downloading video thumbnail 45 ...
+[info] Video Thumbnail 45 does not exist
+[info] Downloading video thumbnail 44 ...
+[info] Video Thumbnail 44 does not exist
+[info] Downloading video thumbnail 43 ...
+[info] Video Thumbnail 43 does not exist
+[info] Downloading video thumbnail 42 ...
+[info] Writing video thumbnail 42 to: C:\Downloads\Bài hát 100% Vol. 2.f133.webp
+[download] Destination: C:\Downloads\Bài hát 100% Vol. 2.f133.mp4
+@PROG 1024 433081 NA 473639.9752977503 0 NA NA
+@PROG 3072 433081 NA 481228.8286834734 0 NA NA
+@PROG 7168 433081 NA 812605.3049354019 0 NA NA
+@PROG 15360 433081 NA 1597077.5041523091 0 NA NA
+@PROG 31744 433081 NA 3112804.4835760877 0 NA NA
+@PROG 64512 433081 NA 1885950.2460253846 0 NA NA
+@PROG 130048 433081 NA 2239487.802401823 0 NA NA
+@PROG 261120 433081 NA 3019413.22070439 0 NA NA
+@PROG 433081 433081 NA 4087906.1705986005 0 NA NA
+@PROG 433081 433081 NA 1774870.4082545142 NA NA NA
+[MoveFiles] Moving file "C:\Downloads\Bài hát 100% Vol. 2.f133.webp" to "C:\Downloads\Bài hát 100% Vol. 2.webp"
+@PATH C:\Downloads\Bài hát 100% Vol. 2.f133.mp4
+Deleting existing file C:\Downloads\Bài hát 100% Vol. 2.webp
+[info] Downloading video thumbnail 42 ...
+[info] Writing video thumbnail 42 to: C:\Downloads\Bài hát 100% Vol. 2.f140.webp
+[download] Destination: C:\Downloads\Bài hát 100% Vol. 2.f140.m4a
+@PROG 1024 309288 NA NA NA NA NA
+@PROG 3072 309288 NA 2155747.346160281 0 NA NA
+@PROG 7168 309288 NA 3051022.0288207834 0 NA NA
+@PROG 15360 309288 NA 5251427.244864688 0 NA NA
+@PROG 31744 309288 NA 8925056.051481431 0 NA NA
+@PROG 64512 309288 NA 15523087.582353279 0 NA NA
+@PROG 130048 309288 NA 26113598.5538108 0 NA NA
+@PROG 261120 309288 NA 9787021.674456012 0 NA NA
+@PROG 309288 309288 NA 10991483.825627208 0 NA NA
+@PROG 309288 309288 NA 5157920.270498517 NA NA NA
+[MoveFiles] Moving file "C:\Downloads\Bài hát 100% Vol. 2.f140.webp" to "C:\Downloads\Bài hát 100% Vol. 2.webp"
+@PATH C:\Downloads\Bài hát 100% Vol. 2.f140.m4a

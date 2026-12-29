@@ -1,0 +1,358 @@
+{
+  "format_bytes": [
+    {
+      "input": null,
+      "expected": "--"
+    },
+    {
+      "input": 0,
+      "expected": "0 B"
+    },
+    {
+      "input": -1,
+      "expected": "--"
+    },
+    {
+      "input": 1,
+      "expected": "1 B"
+    },
+    {
+      "input": 999,
+      "expected": "999 B"
+    },
+    {
+      "input": 999.5,
+      "expected": "1000 B"
+    },
+    {
+      "input": 1000,
+      "expected": "1.0 KB"
+    },
+    {
+      "input": 1049,
+      "expected": "1.0 KB"
+    },
+    {
+      "input": 1050,
+      "expected": "1.1 KB"
+    },
+    {
+      "input": 1250,
+      "expected": "1.3 KB"
+    },
+    {
+      "input": 1350,
+      "expected": "1.4 KB"
+    },
+    {
+      "input": 1450,
+      "expected": "1.5 KB"
+    },
+    {
+      "input": 9950,
+      "expected": "10.0 KB"
+    },
+    {
+      "input": 99949,
+      "expected": "99.9 KB"
+    },
+    {
+      "input": 99950,
+      "expected": "100.0 KB"
+    },
+    {
+      "input": 99999,
+      "expected": "100.0 KB"
+    },
+    {
+      "input": 100000,
+      "expected": "100 KB"
+    },
+    {
+      "input": 100500,
+      "expected": "101 KB"
+    },
+    {
+      "input": 999499,
+      "expected": "999 KB"
+    },
+    {
+      "input": 999500,
+      "expected": "1000 KB"
+    },
+    {
+      "input": 1000000,
+      "expected": "1.0 MB"
+    },
+    {
+      "input": 1250000,
+      "expected": "1.3 MB"
+    },
+    {
+      "input": 1500000,
+      "expected": "1.5 MB"
+    },
+    {
+      "input": 1000000000,
+      "expected": "1.0 GB"
+    },
+    {
+      "input": 2500000000,
+      "expected": "2.5 GB"
+    },
+    {
+      "input": 1000000000000,
+      "expected": "1.0 TB"
+    },
+    {
+      "input": 1250000000000,
+      "expected": "1.3 TB"
+    },
+    {
+      "input": 1000000000000000,
+      "expected": "1000 TB"
+    },
+    {
+      "input": 1234500000000000,
+      "expected": "1235 TB"
+    }
+  ],
+  "format_speed": [
+    {
+      "input": null,
+      "expected": "--"
+    },
+    {
+      "input": 0,
+      "expected": "--"
+    },
+    {
+      "input": -1,
+      "expected": "--"
+    },
+    {
+      "input": 1,
+      "expected": "1 B/s"
+    },
+    {
+      "input": 999,
+      "expected": "999 B/s"
+    },
+    {
+      "input": 999.5,
+      "expected": "1000 B/s"
+    },
+    {
+      "input": 1000,
+      "expected": "1.0 KB/s"
+    },
+    {
+      "input": 1049,
+      "expected": "1.0 KB/s"
+    },
+    {
+      "input": 1050,
+      "expected": "1.1 KB/s"
+    },
+    {
+      "input": 1250,
+      "expected": "1.3 KB/s"
+    },
+    {
+      "input": 1350,
+      "expected": "1.4 KB/s"
+    },
+    {
+      "input": 1450,
+      "expected": "1.5 KB/s"
+    },
+    {
+      "input": 9950,
+      "expected": "10.0 KB/s"
+    },
+    {
+      "input": 99949,
+      "expected": "99.9 KB/s"
+    },
+    {
+      "input": 99950,
+      "expected": "100.0 KB/s"
+    },
+    {
+      "input": 99999,
+      "expected": "100.0 KB/s"
+    },
+    {
+      "input": 100000,
+      "expected": "100 KB/s"
+    },
+    {
+      "input": 100500,
+      "expected": "101 KB/s"
+    },
+    {
+      "input": 999499,
+      "expected": "999 KB/s"
+    },
+    {
+      "input": 999500,
+      "expected": "1000 KB/s"
+    },
+    {
+      "input": 1000000,
+      "expected": "1.0 MB/s"
+    },
+    {
+      "input": 1250000,
+      "expected": "1.3 MB/s"
+    },
+    {
+      "input": 1500000,
+      "expected": "1.5 MB/s"
+    },
+    {
+      "input": 1000000000,
+      "expected": "1.0 GB/s"
+    },
+    {
+      "input": 2500000000,
+      "expected": "2.5 GB/s"
+    },
+    {
+      "input": 1000000000000,
+      "expected": "1.0 TB/s"
+    },
+    {
+      "input": 1250000000000,
+      "expected": "1.3 TB/s"
+    },
+    {
+      "input": 1000000000000000,
+      "expected": "1000 TB/s"
+    },
+    {
+      "input": 1234500000000000,
+      "expected": "1235 TB/s"
+    }
+  ],
+  "format_duration": [
+    {
+      "input": null,
+      "expected": "--"
+    },
+    {
+      "input": 0,
+      "expected": "0:00"
+    },
+    {
+      "input": -1,
+      "expected": "--"
+    },
+    {
+      "input": 0.5,
+      "expected": "0:00"
+    },
+    {
+      "input": 1.5,
+      "expected": "0:02"
+    },
+    {
+      "input": 2.5,
+      "expected": "0:02"
+    },
+    {
+      "input": 59,
+      "expected": "0:59"
+    },
+    {
+      "input": 59.4,
+      "expected": "0:59"
+    },
+    {
+      "input": 59.5,
+      "expected": "1:00"
+    },
+    {
+      "input": 60,
+      "expected": "1:00"
+    },
+    {
+      "input": 65,
+      "expected": "1:05"
+    },
+    {
+      "input": 3599,
+      "expected": "59:59"
+    },
+    {
+      "input": 3599.5,
+      "expected": "1:00:00"
+    },
+    {
+      "input": 3600,
+      "expected": "1:00:00"
+    },
+    {
+      "input": 3600.5,
+      "expected": "1:00:00"
+    },
+    {
+      "input": 3661,
+      "expected": "1:01:01"
+    },
+    {
+      "input": 86400,
+      "expected": "24:00:00"
+    },
+    {
+      "input": 360000,
+      "expected": "100:00:00"
+    }
+  ],
+  "parent_dir": [
+    {
+      "input": "C:\\Users\\Me\\Music\\song.m4a",
+      "expected": "C:\\Users\\Me\\Music"
+    },
+    {
+      "input": "/home/me/music/song.m4a",
+      "expected": "/home/me/music"
+    },
+    {
+      "input": "song.m4a",
+      "expected": ""
+    },
+    {
+      "input": "",
+      "expected": ""
+    },
+    {
+      "input": "\\song.m4a",
+      "expected": "\\"
+    },
+    {
+      "input": "/song.m4a",
+      "expected": "/"
+    },
+    {
+      "input": "C:\\a/b\\c.m4a",
+      "expected": "C:\\a/b"
+    },
+    {
+      "input": "C:/a\\b/c.m4a",
+      "expected": "C:/a\\b"
+    },
+    {
+      "input": "C:\\dir\\",
+      "expected": "C:\\dir"
+    },
+    {
+      "input": "/",
+      "expected": "/"
+    },
+    {
+      "input": "D:\\Nh\\u1EA1c\\b\\u00E0i.m4a",
+      "expected": "D:\\Nh\\u1EA1c\\b"
+    }
+  ]
+}

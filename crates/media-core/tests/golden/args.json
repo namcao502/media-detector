@@ -1,0 +1,80 @@
+{
+  "youtube_access": [
+    {
+      "node": null,
+      "args": [
+        "--remote-components",
+        "ejs:github",
+        "--extractor-args",
+        "youtube:player_client=web_embedded,default"
+      ]
+    },
+    {
+      "node": "",
+      "args": [
+        "--remote-components",
+        "ejs:github",
+        "--extractor-args",
+        "youtube:player_client=web_embedded,default"
+      ]
+    },
+    {
+      "node": "C:\\tools\\node.exe",
+      "args": [
+        "--js-runtimes",
+        "node:C:\\tools\\node.exe",
+        "--remote-components",
+        "ejs:github",
+        "--extractor-args",
+        "youtube:player_client=web_embedded,default"
+      ]
+    }
+  ],
+  "progress_template": [
+    "--newline",
+    "--progress-template",
+    "download:@PROG %(progress.downloaded_bytes)s %(progress.total_bytes)s %(progress.total_bytes_estimate)s %(progress.speed)s %(progress.eta)s %(progress.fragment_index)s %(progress.fragment_count)s"
+  ],
+  "sanitize_folder_name": [
+    {
+      "input": "",
+      "expected": "Playlist"
+    },
+    {
+      "input": "   ",
+      "expected": "Playlist"
+    },
+    {
+      "input": "My Playlist",
+      "expected": "My Playlist"
+    },
+    {
+      "input": "a/b\\c:d*e?f\"g<h>i|j",
+      "expected": "a_b_c_d_e_f_g_h_i_j"
+    },
+    {
+      "input": "a\u0001b\u001Fc",
+      "expected": "a_b_c"
+    },
+    {
+      "input": "trailing... ",
+      "expected": "trailing"
+    },
+    {
+      "input": " . . ",
+      "expected": "Playlist"
+    },
+    {
+      "input": "...",
+      "expected": "Playlist"
+    },
+    {
+      "input": "Nhạc Hài.",
+      "expected": "Nhạc Hài"
+    },
+    {
+      "input": "name\n",
+      "expected": "name_"
+    }
+  ]
+}

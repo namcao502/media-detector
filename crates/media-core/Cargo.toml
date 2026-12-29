@@ -1,0 +1,40 @@
+[package]
+name = "media-core"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+# Test helper: a child process the process-layer tests can script.
+[[bin]]
+name = "fake-child"
+path = "tests/support/fake_child.rs"
+test = false
+
+# Test helper: stands in for yt-dlp.exe in the service tests.
+[[bin]]
+name = "fake-ytdlp"
+path = "tests/support/fake_ytdlp.rs"
+test = false
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+dirs = "7"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+lofty = "0.26"
+mp3lame-encoder = "0.3"
+open = { version = "5", features = ["shellexecute-on-windows"] }
+process-wrap = { version = "11.1", default-features = false, features = ["creation-flags", "job-object", "kill-on-drop", "tokio1"] }
+regex = "1"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "stream", "system-proxy"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+symphonia = { version = "0.6", default-features = false, features = ["aac", "isomp4"] }
+tokio = { version = "1", features = ["io-util", "macros", "process", "rt", "sync", "time"] }
+tokio-util = "0.7"
+url = "2"
+
+[dev-dependencies]
+md5 = "0.8"
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "signal", "test-util"] }
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Threading"] }

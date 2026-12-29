@@ -57,3 +57,7 @@ publish/
 # scratch: filename preview dump (not part of the app)
 /playlist-names.txt
 /playlist-names2.txt
+
+# Rust build output, and golden files made from private local titles.
+/target/
+names.local*.json
