@@ -141,3 +141,8 @@
 - **Quyết định:** golden JSON giữ nguyên làm test hồi quy; code xuất golden mất theo bản C#, lấy lại từ commit `c14e3a1` nếu cần.
 - **Chạy thật:** cài yt-dlp bằng nút Install, Browse sang thư mục có dấu, playlist 720p tải 3 bài rồi Cancel (tag, ảnh bìa, H.264 đúng, không sót tiến trình), đọc clipboard, mở Explorer.
 - **Bài học:** clipboard thuộc về window station, nên thử trong một station riêng thì không đụng clipboard của user; nhưng ở đó cửa sổ không được vẽ.
+
+## Phát hành v0.1.0
+- **Quyết định:** `publish.ps1` đổi đường dẫn nguồn của thư viện (`--remap-path-prefix`), vì thông báo panic trong exe chứa thư mục home của người build, tức là tên user Windows.
+- **Đánh đổi:** build phát hành dùng cờ khác `cargo build --release` thường, nên build xen kẽ hai kiểu thì thư viện phải biên dịch lại (khoảng 4,5 phút).
+- **Chạy thật:** cài bằng lệnh trong README, mở, gỡ sạch cả thư mục, khóa registry và shortcut. Tag nằm ở `6e0ea2c`; sửa đổi `publish.ps1` đến sau tag đó.

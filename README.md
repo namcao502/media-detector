@@ -23,10 +23,7 @@ Written in Rust with [egui](https://github.com/emilk/egui). One exe of about
 
 ## Installing
 
-There is no published release yet; for now, build it from source (below).
-
-Once there is one, this installs or updates the app for the current user, without
-administrator rights:
+This installs or updates the app for the current user, without administrator rights:
 
 ```powershell
 irm https://github.com/namcao502/media-detector/releases/latest/download/install.ps1 | iex

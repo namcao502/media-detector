@@ -22,7 +22,11 @@ $OutputDir = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPS
 # From the repo root, so that .cargo/config.toml applies.
 Push-Location $repo
 try {
-    cargo build --release --locked -p media-app --bin MediaDetector
+    # Panic messages hold source paths, which would put the builder's user name into the exe.
+    # Added to the flags in .cargo/config.toml, not in place of them.
+    $cargoHome = if ($env:CARGO_HOME) { $env:CARGO_HOME } else { Join-Path $HOME '.cargo' }
+    $remap = "target.x86_64-pc-windows-msvc.rustflags=['--remap-path-prefix=$cargoHome=cargo']"
+    cargo build --release --locked --config $remap -p media-app --bin MediaDetector
     if ($LASTEXITCODE -ne 0) { throw "cargo build failed with exit code $LASTEXITCODE" }
 }
 finally {

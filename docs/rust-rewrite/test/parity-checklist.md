@@ -97,5 +97,5 @@ Các mục đã đổi có chủ ý nằm ở bảng "Khác bản C#" trong `pla
 - [x] File tải về bị hỏng, hoặc app đang mở: báo lỗi, bản đang cài không đổi (thật)
 - [x] Không tải được yt-dlp: vẫn cài app, nhắc dùng nút Install (thật)
 - [x] Gỡ: xóa app, cài đặt, yt-dlp, shortcut; giữ file lạ trong thư mục (thật)
-- [ ] Cài từ GitHub Releases thật (chưa có bản phát hành)
+- [x] Cài, mở và gỡ bằng lệnh PowerShell từ GitHub Releases (thật: v0.1.0)
 - [ ] Windows SmartScreen / Defender với exe không ký số
