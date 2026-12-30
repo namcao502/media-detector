@@ -134,4 +134,10 @@
 - **Bài học khi thử cửa sổ:** gửi phím bằng `PostMessage` phải tạm dừng tiến trình rồi gửi trọn cụm, gửi rời thì rơi ký tự; bấm nút qua UI Automation không lấy bàn phím của user.
 - **Chạy thật thêm:** playlist 11 bài sang MP3 đủ 11/11 trong khoảng 80 giây, 3 bài bị 403 (4 lần) rồi tự thử lại được; MP3 lẻ; Fix metadata một file (tên và tag tiếng Việt) và cả thư mục, qua hộp thoại thật của Windows. Tag và ảnh bìa đọc lại bằng mutagen đều đúng.
 - **Bài học khi thử cửa sổ:** chạy app và script trên một desktop riêng (`CreateDesktopW`, `lpDesktop`) thì cửa sổ thử không thể lấy bàn phím của user; UI Automation và `PrintWindow` vẫn dùng được ở đó.
-- **Chưa kiểm tra lại với egui:** nút Paste với clipboard thật, Unikey thật, hộp thoại Browse chọn thư mục lưu, playlist dạng video, tooltip.
+
+## Task 11: Chuyển hẳn sang Rust
+- **Lệch:** xóa bản C# khi checklist còn 6 mục trống, theo yêu cầu của user: Unikey thật, bấm hai link web, máy khác, SmartScreen, bản phát hành thật. Các mục này không cần bản C# để kiểm tra.
+- **Lệch:** không làm `impl/test-map.md`; test C# không port đã ghi ở từng task phía trên.
+- **Quyết định:** golden JSON giữ nguyên làm test hồi quy; code xuất golden mất theo bản C#, lấy lại từ commit `c14e3a1` nếu cần.
+- **Chạy thật:** cài yt-dlp bằng nút Install, Browse sang thư mục có dấu, playlist 720p tải 3 bài rồi Cancel (tag, ảnh bìa, H.264 đúng, không sót tiến trình), đọc clipboard, mở Explorer.
+- **Bài học:** clipboard thuộc về window station, nên thử trong một station riêng thì không đụng clipboard của user; nhưng ở đó cửa sổ không được vẽ.

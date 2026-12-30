@@ -1,53 +1,37 @@
 # Build output.
-[Bb]in/
-[Oo]bj/
-[Dd]ebug/
-[Rr]elease/
+/target/
+/publish/
 
-# No executable belongs in this repo's history. The vendored tools alone are
-# ~300 MB and git never forgets a blob, so this is a blanket rule rather than a
-# per-folder one: a stray exe committed once cannot be taken back out.
+# Left behind by the C# version of the app, which was removed.
+/MediaDetector.*/
+
+# No executable belongs in this repo's history: git never forgets a blob.
 *.exe
 *.dll
 *.zip
 *.7z
 *.part
 
-# The vendored-tools drop point. Everything except the README, so an interrupted
-# download (.part, a half-extracted archive) is covered without listing types.
-vendor/*
-!vendor/README.md
+# The tools the app runs. Everything except the README, so an interrupted download
+# is covered without listing types.
+/vendor/*
+!/vendor/README.md
 
-# Settings and logs. AppPaths puts these at the repo root when the app runs out
-# of a build output inside it, so running the app or the tests creates them here.
+# Settings and logs of an app that runs from inside the repo.
 /data/
 
-# Visual Studio / Rider / VS Code
+# Golden files made from private local titles.
+names.local*.json
+
+# Editors and the system
 .vs/
 .vscode/
 .idea/
 *.user
 *.suo
-*.userosscache
-*.sln.docstates
-
-# NuGet
-*.nupkg
-packages/
-!packages/build/
-
-# Test and coverage output
-[Tt]est[Rr]esult*/
-coverage/
-*.coverage
-*.trx
-
-# Publish output
-publish/
-*.publishsettings
-
-# misc
 .DS_Store
+
+# Secrets
 *.pem
 .env*
 
@@ -57,7 +41,3 @@ publish/
 # scratch: filename preview dump (not part of the app)
 /playlist-names.txt
 /playlist-names2.txt
-
-# Rust build output, and golden files made from private local titles.
-/target/
-names.local*.json

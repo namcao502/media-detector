@@ -340,3 +340,14 @@ fn panicking_download_frees_the_row() {
     assert!(window.shows("Download 1080p MP4"), "Retry is offered");
     assert!(!window.shows("Cancel 1080p MP4"), "nothing runs");
 }
+
+#[test]
+fn resting_the_mouse_on_a_name_shows_the_title_on_youtube() {
+    let (backend, _, _) = fakes();
+    let mut window = Window::ready(backend);
+    show(&mut window, "video", "A video - Some channel");
+    let hovered = window.hover("A video - Some channel", "On YouTube: A video");
+    assert_eq!(hovered, [0, 1]);
+    show(&mut window, "A", "Alpha one - Singer");
+    assert_eq!(window.hover("Alpha one - Singer", "Alpha one"), [0, 1]);
+}

@@ -1,4 +1,4 @@
-//! Logic ported from `MediaDetector.Core`, checked against golden data exported from the C# code.
+//! Everything but the window. Golden data holds naming and parsing to what the earlier C# app did.
 
 pub mod display;
 pub mod formats;

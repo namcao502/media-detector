@@ -4,7 +4,7 @@ Một dòng cho mỗi nút, ô nhập, thông báo và trạng thái trong năm 
 Các mục đã đổi có chủ ý nằm ở bảng "Khác bản C#" trong `plan.md`, không lặp lại ở đây.
 
 - `[x]` đã kiểm tra trên bản Rust. **test** = test tự động, **thật** = chạy app thật.
-- `[ ]` chưa ai kiểm tra; phải làm trước Task 11.
+- `[ ]` chưa kiểm tra. Bản C# đã bị xóa khi còn các mục này; code cũ nằm ở commit `c14e3a1`.
 - Cột đối chiếu là code và XAML của bản C#; chưa mở hai app cạnh nhau.
 
 > Dấu "thật" được đánh khi giao diện còn là Slint. Sau khi đổi sang egui chỉ chạy thật lại các mục ghi ở `impl/impl-notes.md`, mục "Đổi giao diện từ Slint sang egui".
@@ -13,32 +13,32 @@ Các mục đã đổi có chủ ý nằm ở bảng "Khác bản C#" trong `pla
 
 - [x] Nút Fix metadata mở cửa sổ (test, thật)
 - [x] Chọn System / Light / Dark, nhớ sau khi mở lại (test, thật)
-- [ ] Chú thích khi rê chuột: Fix metadata, Settings, đường dẫn đang lưu
+- [x] Chú thích khi rê chuột: Fix metadata, Settings, đường dẫn đang lưu (test)
 - [x] "Checking dependencies...", "Ready", "1 problem" (test, thật)
 - [x] Nút Recheck, khóa khi đang kiểm tra (test)
 - [x] Nút `...` mở chi tiết yt-dlp: phiên bản và đường dẫn (thật)
 - [x] Thiếu yt-dlp: ô link và Detect bị khóa, có nút Install, log cài đặt hiện từng dòng (test)
-- [ ] Install tải yt-dlp thật về `vendor/`
-- [ ] Nút Get it và Open folder ở dòng yt-dlp
+- [x] Install tải yt-dlp thật về `vendor/` (thật)
+- [ ] Bấm Get it ở dòng yt-dlp (link còn sống, chưa bấm thật)
 - [x] Cập nhật yt-dlp lỗi: "Update failed -- click Retry to try again" và nút Retry (test)
 - [x] Thư mục lưu: hiện đường dẫn, Reset về mặc định, nhớ sau khi mở lại (test)
-- [ ] Hộp thoại Browse
-- [ ] Nút Open mở Explorer
+- [x] Hộp thoại Browse, cả thư mục có dấu và khi bấm Cancel (thật)
+- [x] Mở thư mục bằng Explorer; mọi nút Open và Open Folder dùng chung một hàm (thật: gọi hàm đó, chưa bấm từng nút)
 - [x] Ô link: chữ gợi ý, viền xanh khi đang gõ, Enter để Detect (thật)
 - [x] Link sai: "Enter a YouTube video or playlist link" (test)
 - [x] Khung lỗi và nút Dismiss (test, thật)
 - [x] "Clean names" dùng chung cho video và playlist, nhớ lựa chọn (test)
 - [x] Thẻ tên video và kênh, ảnh thu nhỏ (test, thật)
 - [x] Nút Paste dán link rồi tự đọc (test)
-- [ ] Nút Paste với clipboard thật của Windows
-- [ ] Gõ tiếng Việt bằng Unikey ở ô link, ô tên file, ô Title / Artist
+- [x] Đọc clipboard thật của Windows (thật: gọi hàm đọc của app; từ nút Paste trở đi là test)
+- [ ] Gõ tiếng Việt bằng Unikey thật ở ô link, ô tên file, ô Title / Artist
 
 ## FileNameRow
 
 - [x] Tên file xem trước, nút Edit (thật)
 - [x] Enter hoặc Save để lưu, Escape hoặc Cancel để bỏ (thật)
 - [x] Reset to automatic khi đã đặt tên riêng (thật)
-- [ ] Chú thích tên trên YouTube khi rê chuột
+- [x] Chú thích tên trên YouTube khi rê chuột (test)
 
 ## FormatTabsView
 
@@ -49,20 +49,18 @@ Các mục đã đổi có chủ ý nằm ở bảng "Khác bản C#" trong `pla
 - [x] Bước đang làm, phần trăm, dung lượng, thời gian còn lại (test, thật)
 - [x] "no update for Ns" (test)
 - [x] "Saved to ..." và nút Open Folder hiện ra (test, thật)
-- [ ] Bấm Open Folder mở Explorer
 - [x] Dòng lỗi, dòng đã hủy (test, thật)
 
 ## PlaylistPanelView
 
 - [x] Tên playlist, số bài (test, thật)
 - [x] Video / Music, MP3 / M4A; số bài cùng lúc nằm ở Settings (test, thật)
-- [ ] Tải playlist dạng video trong cửa sổ
+- [x] Tải playlist dạng video trong cửa sổ (thật: 720p, 3 bài rồi Cancel)
 - [x] Download all N tracks, Cancel, Download again, Start again (test, thật)
 - [x] "N of M done", phần trăm chung, "N downloading . tốc độ" (test, thật)
 - [x] Từng bài: biểu tượng, phần trăm, bước, "retry 2/5", "failed" (test, thật)
 - [x] Tổng kết: "Downloaded N of M", " -- stopped", "(N failed)" (test, thật)
-- [ ] Bấm Open Folder của playlist
-- [ ] Chú thích tên gốc của bài khi rê chuột
+- [x] Chú thích tên gốc của bài khi rê chuột (test)
 
 ## MetadataFixWindow
 
@@ -80,7 +78,7 @@ Các mục đã đổi có chủ ý nằm ở bảng "Khác bản C#" trong `pla
 ## Chỉ có ở bản Rust
 
 - [x] About: phiên bản app, phiên bản yt-dlp, giấy phép LAME (test, thật)
-- [ ] Nút LAME website
+- [ ] Bấm LAME website (link còn sống, chưa bấm thật)
 
 ## Đóng gói
 

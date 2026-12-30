@@ -259,6 +259,20 @@ fn output_dir_persists_and_default_is_stored_as_none() {
 }
 
 #[test]
+fn resting_the_mouse_explains_buttons_and_cut_texts() {
+    let mut window = Window::ready(backend());
+    let folder = window.settings_path.with_file_name("long ".repeat(30));
+    window.harness.state_mut().choose_output_dir(&folder);
+    let path = folder.display().to_string();
+    window.see(&path);
+    assert_eq!(window.hover(&path, &path), [1, 2], "the whole path");
+    assert_eq!(window.hover("Settings", "Settings"), [1, 2]);
+    window.click("Settings");
+    let about = "Rewrite the title/artist tag on an already-downloaded file";
+    assert_eq!(window.hover("Fix metadata", about), [0, 1]);
+}
+
+#[test]
 fn install_streams_its_log_then_rechecks() {
     let act: media_app::Act = Box::new(|_, lines, _| {
         Box::pin(async move {

@@ -1,4 +1,4 @@
-//! Compares the Rust port with outputs exported from the C# code (`GoldenExportTests`).
+//! Compares with outputs exported from the earlier C# app, which commit c14e3a1 still holds.
 
 use std::path::PathBuf;
 

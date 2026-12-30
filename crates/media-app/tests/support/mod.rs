@@ -192,6 +192,15 @@ impl Window {
         self.harness.run_steps(3);
     }
 
+    /// How many times `label` shows, before and after the mouse rests on `target`.
+    #[track_caller]
+    pub fn hover(&mut self, target: &str, label: &str) -> [usize; 2] {
+        let before = self.harness.query_all_by_label(label).count();
+        self.element(target).hover();
+        self.harness.run_steps(8);
+        [before, self.harness.query_all_by_label(label).count()]
+    }
+
     #[track_caller]
     pub fn type_into(&mut self, label: &str, text: &str) {
         self.element(label).set_text_value_accesskit(text);
